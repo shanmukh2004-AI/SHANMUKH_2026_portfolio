@@ -128,10 +128,19 @@ p {
     border: 2px solid var(--accent-color);
 }
 
+
 .btn-primary:hover {
+
     background-color: transparent;
     color: var(--accent-color);
     border-color: var(--accent-color);
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 0 20px rgba(59,130,246,0.6),
+        0 0 40px rgba(59,130,246,0.35);
+
 }
 
 .btn-secondary {
