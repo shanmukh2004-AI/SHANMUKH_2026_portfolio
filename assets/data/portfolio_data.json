@@ -1,30 +1,30 @@
 {
   "portfolio_style": "modern_ai",
   "theme": {
-    "primary_color": "#0A0A0A",
-    "secondary_color": "#1A1A1A",
-    "accent_color": "#60A5FA",
-    "design_style": "Clean, minimalist, dark-mode inspired with subtle gradients and geometric elements"
+    "primary_color": "#0D1117",
+    "secondary_color": "#2D3748",
+    "accent_color": "#00FFFF",
+    "design_style": "futuristic dark theme with multiple accent colors (blue, cyan, purple, emerald, and indigo), glassmorphism, gradients, glowing effects, and smooth professional animations."
   },
   "personal_info": {
-    "name": "D. SHANMUKHESHWAR",
-    "title": "AI Engineer | Generative AI & LLM Specialist",
-    "email": "shanmukh8324@gmail.com",
+    "name": "D. Shanmukheshwar",
+    "title": "AI Engineer | Python Developer | Generative AI | NLP | LLM Applications",
+    "email": "dasarishanmukheswar@gmail.com",
     "phone": "+91 6304203835",
     "location": "",
-    "linkedin": "https://www.linkedin.com/in/d-shanmukheswar-27084b326",
-    "github": "https://github.com/shanmukh2004-AI",
+    "linkedin": "linkedin.com/in/d-shanmukheswar-27084b326",
+    "github": "github.com/shanmukh2004-AI",
     "website": ""
   },
   "hero": {
-    "headline": "Transforming Ideas into Intelligent AI Solutions",
-    "subheadline": "AI Engineer specializing in Generative AI, NLP, and Python-based LLM Applications.",
+    "headline": "Innovating AI Solutions: Building Scalable Generative AI & NLP Applications",
+    "subheadline": "AI Engineer specializing in Python, FastAPI, and LLM-powered backend systems, passionate about transforming complex problems into intelligent automation workflows.",
     "cta_text": "Explore My Projects"
   },
-  "about": "An ambitious AI Engineer with 5 months of hands-on experience in the NLP domain, focused on developing robust Python-based AI applications. My expertise spans building scalable backend services with FastAPI, integrating Large Language Models (LLMs) like Google Gemini, and implementing advanced techniques such as Retrieval-Augmented Generation (RAG) and Prompt Engineering. I am passionate about crafting innovative solutions for document intelligence, resume parsing, and AI-powered automation. With a solid foundation in Machine Learning fundamentals and a drive for continuous learning, I am dedicated to designing and deploying intelligent systems that solve complex real-world challenges and drive business value. Currently seeking opportunities as an AI Engineer, Python Developer, or Generative AI Engineer to contribute to cutting-edge AI advancements.",
+  "about": "An innovative AI Engineer with 5 months of intensive experience in the NLP domain, specializing in Python-based AI application development. My expertise lies in crafting scalable AI-powered backend solutions using cutting-edge technologies like FastAPI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Google Gemini. I have a proven track record in developing enterprise AI applications, including document intelligence systems, resume parsing workflows, and AI-powered website generation. Passionate about solving real-world business challenges, I combine robust backend engineering with Generative AI to design intelligent automation workflows. Committed to continuous skill enhancement in machine learning and intelligent automation, I thrive on analytical thinking and collaborative problem-solving to deliver impactful, production-ready AI systems.",
   "skill_categories": {
     "programming_languages": [
-      "Python (Core & Advanced)"
+      "Python"
     ],
     "frameworks": [
       "FastAPI",
@@ -32,9 +32,9 @@
     ],
     "frontend": [],
     "backend": [
-      "REST API Development",
-      "Asynchronous Programming (Async/Await)",
-      "Pydantic"
+      "REST API Design",
+      "WebSockets",
+      "Asynchronous Programming"
     ],
     "databases": [
       "FAISS (Vector Database)"
@@ -42,17 +42,22 @@
     "cloud": [],
     "ai_ml": [
       "Generative AI",
+      "Natural Language Processing (NLP)",
       "Large Language Models (LLMs)",
-      "Google Gemini",
       "Retrieval-Augmented Generation (RAG)",
       "Prompt Engineering",
-      "NLP",
-      "Machine Learning (EDA, Regression, Decision Trees, Random Forest, K-Means)",
-      "AI Workflow Automation",
-      "Resume Parsing",
-      "Semantic Search",
+      "Google Gemini",
+      "Sentence Transformers",
       "BM25",
-      "Chatbot Architecture"
+      "Machine Learning Fundamentals",
+      "Exploratory Data Analysis (EDA)",
+      "Regression",
+      "Decision Trees",
+      "Random Forest",
+      "K-Means",
+      "Data Cleaning",
+      "Preprocessing",
+      "Data Visualization"
     ],
     "tools": [
       "Git",
@@ -61,42 +66,37 @@
       "NumPy",
       "Pandas",
       "Matplotlib",
-      "Sentence Transformers",
       "python-docx",
       "PyPDF",
-      "python-dotenv",
-      "REST Architecture",
-      "WebSockets Concepts"
+      "python-dotenv"
     ]
   },
   "experience": [
     {
       "company": "Worktual Innovation Pvt. Ltd.",
       "role": "Trainee Software Engineer – Python (NLP Team)",
-      "duration": "August 2025 – December 2025",
+      "duration": "August 2025 – December 2025 (5 months)",
       "responsibilities": [
         "Developed Python backend modules for AI-powered applications within the NLP team.",
+        "Built RESTful backend APIs using FastAPI and integrated asynchronous workflows.",
         "Worked on chatbot development using Large Language Models (LLMs) and Prompt Engineering.",
-        "Assisted in implementing Retrieval-Augmented Generation (RAG) workflows for document-based AI responses.",
-        "Built RESTful backend APIs using FastAPI.",
-        "Integrated Google Gemini models into AI workflows and backend services.",
-        "Participated in Speech-to-Text (STT) data collection, preprocessing, and AI workflow development.",
-        "Worked with asynchronous backend development and API integration.",
-        "Debugged backend applications and optimized Python code for production use.",
-        "Collaborated with cross-functional teams to develop AI features and backend automation."
+        "Implemented Retrieval-Augmented Generation (RAG) workflows for document-based AI responses.",
+        "Integrated Google Gemini models into production-oriented AI workflows and backend services.",
+        "Participated in Speech-to-Text (STT) data collection, preprocessing, and AI workflow automation.",
+        "Optimized and debugged Python source code for better efficiency and runtime performance."
       ],
       "key_contributions": [
-        "Streamlined NLP application development by contributing Python backend modules, enhancing system efficiency.",
-        "Enhanced AI response quality and context by implementing RAG workflows and integrating Google Gemini.",
-        "Developed and debugged production-ready FastAPI backend APIs, contributing to robust application infrastructure.",
-        "Improved AI awareness and adoption by assisting in STT data processing and workflow development."
+        "Successfully developed and integrated scalable Python backend modules for critical AI applications.",
+        "Implemented robust RAG workflows, significantly enhancing AI response accuracy and context.",
+        "Integrated Google Gemini, boosting the capability and performance of production AI services.",
+        "Improved code efficiency and runtime performance through dedicated optimization and debugging efforts."
       ]
     }
   ],
   "projects": [
     {
       "title": "Atom AI – Enterprise Knowledge Assistant",
-      "description": "Developed an advanced AI-powered Enterprise Knowledge Assistant designed to revolutionize information retrieval within organizations. This system allows users to upload diverse documents and query them using natural language, providing accurate and context-aware responses through Retrieval-Augmented Generation (RAG).",
+      "description": "Developed an AI-powered Enterprise Knowledge Assistant enabling users to upload documents and query them using natural language. This system leverages advanced RAG techniques to provide accurate, context-aware responses.",
       "technologies": [
         "Python",
         "FastAPI",
@@ -109,27 +109,25 @@
         "Prompt Engineering"
       ],
       "key_features": [
-        "Document Upload & Indexing",
-        "Natural Language Querying",
-        "Semantic Search",
-        "Keyword Search (BM25)",
-        "Context-Aware AI Responses",
-        "Interactive Streamlit Frontend",
-        "Enterprise Document Intelligence Workflow"
+        "Document upload and management",
+        "Natural language querying of documents",
+        "Semantic search capabilities",
+        "Hybrid retrieval (BM25 keyword search combined with semantic search)",
+        "Context-aware response generation powered by LLMs",
+        "Interactive web-based user interface"
       ],
-      "business_impact": "Enables rapid access to enterprise knowledge, significantly reduces information retrieval time, and improves decision-making processes across organizations.",
+      "business_impact": "Improved internal information retrieval efficiency by providing quick, accurate access to enterprise knowledge bases, reducing manual search time and enhancing data-driven decision-making.",
       "technical_highlights": [
-        "Implemented a hybrid search mechanism combining FAISS vector database for semantic search with BM25 for keyword retrieval.",
-        "Leveraged Google Gemini for sophisticated context understanding and robust response generation.",
-        "Developed a scalable FastAPI backend and an intuitive Streamlit UI, creating a comprehensive end-to-end solution.",
-        "Designed a robust enterprise-grade document intelligence workflow."
+        "Implemented semantic search using Sentence Transformers and integrated a FAISS vector database.",
+        "Engineered a multi-stage hybrid data retrieval system combining BM25 keyword search with semantic search for comprehensive results.",
+        "Integrated Google Gemini for advanced context-aware response generation, ensuring high relevance.",
+        "Built scalable FastAPI backend services to support robust data processing and API interaction, coupled with an intuitive Streamlit UI."
       ],
-      "repository_link": "https://github.com/shanmukh2004-AI/Atom_Enterprise_Knowledge_Assistant",
-      "live_demo_link": ""
+      "github_link": "github.com/shanmukh2004-AI/atom-ai"
     },
     {
       "title": "Portfolio Vibe AI – Resume to Portfolio Generator",
-      "description": "Created an innovative AI-powered application that automates the transformation of resumes into professional, ready-to-deploy portfolio websites. This tool significantly reduces the effort and time required for job seekers to establish a strong online presence, providing a competitive edge in the job market.",
+      "description": "Created an innovative AI-powered application that automates the conversion of resumes into professional, modern portfolio websites using Generative AI.",
       "technologies": [
         "Python",
         "Streamlit",
@@ -140,23 +138,19 @@
         "python-docx"
       ],
       "key_features": [
-        "Resume Parsing (PDF, DOCX, TXT)",
-        "Automatic Text Extraction & Cleaning",
-        "AI-Powered Portfolio Content Generation",
-        "HTML/CSS/JS Source Code Generation",
-        "Live Portfolio Preview",
-        "Downloadable ZIP Export",
-        "Complete End-to-End AI Workflow"
+        "Multi-format resume parsing (PDF, DOCX, TXT files)",
+        "Automated text extraction and cleaning workflows",
+        "Dynamic generation of HTML, CSS, and JavaScript code for portfolio layouts",
+        "Live preview feature for generated websites",
+        "Downloadable ZIP exports of complete portfolio projects"
       ],
-      "business_impact": "Empowers job seekers to quickly generate professional, customized portfolio websites, enhancing their personal branding and visibility to recruiters and hiring managers.",
+      "business_impact": "Streamlined and democratized the creation of professional online portfolios, saving users significant time and effort while enhancing their online presence and career opportunities.",
       "technical_highlights": [
-        "Utilized Google Gemini for dynamic and creative content generation based on parsed resume input.",
-        "Implemented robust resume parsing capabilities for diverse file formats (PDF, DOCX, TXT).",
-        "Designed a complete end-to-end Generative AI workflow specifically for website creation from structured data.",
-        "Provided a user-friendly Streamlit interface for seamless interaction, real-time preview, and output generation."
+        "Engineered robust resume parsing workflows capable of handling various document formats (PDF, DOCX, TXT) with automated text cleaning for optimal data extraction.",
+        "Utilized Google Gemini with sophisticated Prompt Engineering to dynamically generate front-end code (HTML, CSS, JavaScript) for custom and responsive portfolio layouts.",
+        "Developed an end-to-end AI application featuring an interactive Streamlit user interface and functionality for exporting generated websites as downloadable ZIP archives."
       ],
-      "repository_link": "https://github.com/shanmukh2004-AI/Portfolio-Vibe-AI-Showcase",
-      "live_demo_link": ""
+      "github_link": "github.com/shanmukh2004-AI/portfolio-vibe-ai"
     }
   ],
   "education": [
@@ -168,50 +162,33 @@
     },
     {
       "institution": "Government Junior College (Boys), Uravakonda",
-      "degree": "Intermediate (MPC)",
-      "field_of_study": "Mathematics, Physics, Chemistry",
+      "degree": "Intermediate",
+      "field_of_study": "MPC",
       "graduation_year": "2021"
     },
     {
       "institution": "ZPHS (Central), Uravakonda, Anantapur",
-      "degree": "Secondary School Certificate (SSC)",
-      "field_of_study": "",
+      "degree": "SSC",
+      "field_of_study": "General Studies",
       "graduation_year": "2019"
     }
   ],
   "certifications": [
-    {
-      "title": "Certificate of Appreciation – AI & Machine Learning Technical Instructor",
-      "issuer": "Niswartha Foundation",
-      "date": "May 2026"
-    },
-    {
-      "title": "Exploratory Data Analysis 101",
-      "issuer": "Juno",
-      "date": "October 2025"
-    },
-    {
-      "title": "Basics of Python",
-      "issuer": "UniAthena (Cambridge International Qualifications)",
-      "date": "October 2024"
-    },
-    {
-      "title": "Problem Solving and Critical Thinking Skills",
-      "issuer": "FullbridgeX (edX)",
-      "date": "April 2024"
-    }
+    "Certificate of Appreciation – AI & Machine Learning Technical Instructor, Niswartha Foundation (May 2026)",
+    "Exploratory Data Analysis 101, Juno (October 2025)",
+    "Basics of Python, UniAthena / Cambridge International Qualifications (October 2024)",
+    "Problem Solving and Critical Thinking Skills, FullbridgeX / edX (April 2024)"
   ],
   "achievements": [
-    "Developed two complete end-to-end AI applications using Generative AI, demonstrating full lifecycle development capabilities.",
-    "Built production-oriented FastAPI backend services, showcasing expertise in scalable and robust API development.",
-    "Designed and implemented advanced Retrieval-Augmented Generation (RAG) pipelines, significantly enhancing AI system accuracy and context.",
-    "Successfully integrated Google Gemini into real-world AI workflows, leveraging state-of-the-art LLMs for practical applications.",
-    "Delivered impactful AI and Machine Learning awareness sessions to over 200 school students, fostering community engagement and education."
+    "Developed two end-to-end Generative AI applications, demonstrating expertise in AI system design and implementation.",
+    "Built production-ready FastAPI backend systems, showcasing proficiency in creating robust and scalable API services.",
+    "Designed and implemented robust hybrid Retrieval-Augmented Generation (RAG) pipelines for enhanced AI response accuracy.",
+    "Trained over 200 school students on AI awareness, covering LLMs, RAG, and Machine Learning basics, as a Technical Instructor for Niswartha Foundation."
   ],
   "contact": {
-    "email": "shanmukh8324@gmail.com",
+    "email": "dasarishanmukheswar@gmail.com",
     "phone": "+91 6304203835",
-    "linkedin": "https://www.linkedin.com/in/d-shanmukheswar-27084b326",
-    "github": "https://github.com/shanmukh2004-AI"
+    "linkedin": "linkedin.com/in/d-shanmukheswar-27084b326",
+    "github": "github.com/shanmukh2004-AI"
   }
 }
